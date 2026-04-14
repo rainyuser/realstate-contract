@@ -23,4 +23,8 @@ npm install
 npx hardhat test
 ```
 
-## Test coverage
+## Contract address
+
+Deployed and verified on Sepolia testnet:
+- Address: `0x6ba2c572dC2FC96DeA80827c4e893c26ea4b4CB0`
+- Etherscan: https://sepolia.etherscan.io/address/0x6ba2c572dC2FC96DeA80827c4e893c26ea4b4CB0#code
