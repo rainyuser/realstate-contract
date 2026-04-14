@@ -23,8 +23,33 @@ npm install
 npx hardhat test
 ```
 
+## Test results
+
+RealEstate
+createProperty
+✔ should create a property with ID 1
+✔ should increment nextPropertyId after creation
+✔ should reject if caller is not owner
+buyTokens
+✔ should assign tokens to buyer
+✔ should reduce available tokens
+✔ should reject if not enough tokens available
+✔ should reject if property does not exist
+distributeProfit
+✔ should increase profitPerToken
+✔ should reject if no tokens have been sold
+✔ should reject if caller is not owner
+claim
+✔ should send ETH to investor after claim
+✔ should reject second claim if no new profits
+✔ should reject if investor has no tokens
+reentrancy attack
+✔ should not allow reentrancy on claim
+14 passing
+
 ## Contract address
 
 Deployed and verified on Sepolia testnet:
+
 - Address: `0x6ba2c572dC2FC96DeA80827c4e893c26ea4b4CB0`
 - Etherscan: https://sepolia.etherscan.io/address/0x6ba2c572dC2FC96DeA80827c4e893c26ea4b4CB0#code
